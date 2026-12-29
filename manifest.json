@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://muse.ai/files/1429849190220648/3489034534632334/k6zb1wvpamxoe0eu8srwhg1v/ESP-Bridge-Windows-v1.0.3-update.zip",
-  "sha256": "521b9d572692aa2a0f1d177919eb857d82aa947336fd60e7853988851020f8bd",
-  "notes": "Robust updater: rename-based swap, retries, hash verify, update log."
+  "version": "1.0.4",
+  "url": "https://muse.ai/files/1429849190220648/968036729611271/ve9bc7ctbgyeqhkn542r6w21/ESP-Bridge-Windows-v1.0.4-update.zip",
+  "sha256": "e42f917b4848388d80076e1e6d589298389a94b076bb50fc9a102781c7d33b9a",
+  "notes": "Copy address button beside Copy Token. Robust updater from v1.0.3."
 }
